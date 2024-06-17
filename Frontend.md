@@ -10,3 +10,6 @@ Developed so far in basic typescript, building off of `lumino` Widget classes.
 * `activate` Function
 > * defines dummy commands within existing Menu
 > * Defines widget and widget tracker (currently there exists a bug where the extension is the active window when the page is reloaded on a non-native Jupyter lab side tab (i.e. another extension)
+
+* Python package
+> * Have started to develop a python package version of the software (per the tutorial's instructions), but it is out of date now.
