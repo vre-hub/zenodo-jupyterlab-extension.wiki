@@ -1,1 +1,1 @@
-Frontend
+*Basics from JupyterLab APOD Extension tutorial*
