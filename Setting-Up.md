@@ -11,3 +11,13 @@ Install the python dependencies and point the local Jupyter lab to the extension
 `jupyter labextension develop --overwrite .`\
 NOTE: These should obviously be run within the project directory.
 
+Now, install yarn:\
+`conda install yarn`
+
+Install necessary dependencies:\
+`yarn install`
+
+Now build the extension (to be repeated whenever a change has been saved):\
+`yarn run build`
+
+Run Jupyter Lab in the same environment, and the extension should be there.
