@@ -11,6 +11,10 @@ Install the python dependencies and point the local Jupyter lab to the extension
 `jupyter labextension develop --overwrite .`\
 NOTE: These should obviously be run within the project directory.
 
+There tends to be weird package issues, and if this is the case or you have a node_modules or .yarn/cache directory in this project folder already, run the following code:\
+`rm -rf node_modules`\
+`rm -rf .yarn/cache`
+
 Now, install yarn:\
 `conda install yarn`
 
